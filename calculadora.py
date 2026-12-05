@@ -28,5 +28,5 @@ while(True):
  elif(operacao == 0):
   print('Saindo da calculadora...')
   break
-
+ 
 #codigo feito 100% funcionando!.
