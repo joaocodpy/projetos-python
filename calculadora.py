@@ -30,4 +30,4 @@ while(True):
   break
 
  
-#codigo feito 100% funcionando!
+#codigo feito 100% funcionando!.
